@@ -110,6 +110,33 @@ Open **http://localhost:3000** and start exploring.
 
 ---
 
+## ✦ Mobile (Expo)
+
+The `mobile/` folder is the React Native port. It uses Expo SDK 58 with file-based routes in `mobile/src/app/`.
+
+```bash
+cd mobile
+npm install
+cp .env.example .env.local   # add your keys
+npm start                    # Expo Go / dev server
+```
+
+| Variable | What it is |
+|---|---|
+| `EXPO_PUBLIC_TMDB_API_KEY` | TMDB v3 API key |
+| `EXPO_PUBLIC_SUPABASE_URL` | Supabase project URL |
+| `EXPO_PUBLIC_SUPABASE_ANON_KEY` | Supabase publishable key *(never the service_role key)* |
+
+```bash
+npm run typecheck   # tsc --noEmit
+npm run lint        # expo lint
+npx expo-doctor     # dependency & config check
+```
+
+Playback opens the same embedded sources in the system browser; Continue Watching uses elapsed time in the player screen. Native builds use EAS (`npx eas-cli@latest build`).
+
+---
+
 ## ✦ Scripts
 
 ```bash

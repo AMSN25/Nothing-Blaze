@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "CineBlaze",
+    "slug": "cineblaze",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "cineblaze",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cineblaze.app"
+    },
+    "android": {
+      "package": "com.cineblaze.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      "expo-web-browser"
+    ]
+  }
+}
